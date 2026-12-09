@@ -1,0 +1,12 @@
+body {
+    background-color: #fff9dd;
+}
+.container {
+    text-align: left;
+    display: flex;
+    margin: 20px;
+}
+.container h1 {
+    font-size: 30px;
+    margin-left: 20px;
+}
